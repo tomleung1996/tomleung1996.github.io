@@ -3,12 +3,34 @@ title: "Zhentao Liang"
 title-block-style: none
 body-classes: home-page
 page-layout: full
+include-in-header:
+  text: |
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "url": "https://www.tomleung.cn/",
+      "primaryImageOfPage": "https://www.tomleung.cn/assets/img/zhentao-liang.jpg",
+      "mainEntity": {
+        "@type": "Person",
+        "@id": "https://www.tomleung.cn/#person",
+        "name": "Zhentao Liang",
+        "alternateName": "梁镇涛",
+        "image": "https://www.tomleung.cn/assets/img/zhentao-liang.jpg",
+        "sameAs": [
+          "https://orcid.org/0000-0003-2927-3523",
+          "https://scholar.google.com/citations?user=UwWFVMcAAAAJ",
+          "https://github.com/tomleung1996"
+        ]
+      }
+    }
+    </script>
 ---
 
 ::: {.hero}
 ::: {.hero-photo}
 ::: {.profile-frame}
-![](assets/img/profile_pic.jpg){fig-alt="Portrait of Zhentao Liang"}
+![](assets/img/zhentao-liang.jpg){fig-alt="Portrait of Zhentao Liang"}
 :::
 
 <div class="profile-contact" aria-label="Contact links">
