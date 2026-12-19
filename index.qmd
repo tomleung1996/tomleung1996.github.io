@@ -47,11 +47,12 @@ include-in-header:
 ::: {.hero-bio}
 Zhentao Liang (梁镇涛) is a Hongyi Postdoctoral Fellow at the [School of Information Management, Wuhan University](https://sim.whu.edu.cn/), and currently a guest researcher at the [Centre for Science and Technology Studies (CWTS)](https://www.cwts.nl/), Leiden University. He received his Ph.D. in Information Science from Wuhan University, supervised by Prof. [Gang Li](https://sim.whu.edu.cn/info/1560/13323.htm), and was jointly trained at CWTS as a China Scholarship Council fellow under Dr. [Nees Jan van Eck](https://www.universiteitleiden.nl/en/staffmembers/nees-jan-van-eck). He received his B.A. from [Sun Yat-sen University](https://www.sysu.edu.cn/).
 
-His research applies scientometric and computational approaches to understand the dynamics of scientific knowledge systems. Specifically, his research focuses on three threads:
+His research lies at the intersection of **scientometrics, science of science, and innovation studies**. He develops and applies computational methods to understand how scientific knowledge evolves, how innovation emerges, and how science and technology interact. His research interests include:
 
-- **Scientific innovation and its predictability.** Identification and explainable prediction of scientific innovation, with particular attention to cross-disciplinary convergence and disruptive breakthroughs, and to the structural and intellectual conditions that give rise to transformative research.
-- **Large-scale science mapping.** Computational approaches to characterizing the structure of science at scale, drawing on multiple relational perspectives, including topical, methodological, and epistemic linkages, to reveal how knowledge is connected, clustered, and reorganized over time.
-- **Societal reach of basic research.** The relationship between science and technology as two distinct yet intertwined knowledge systems, tracing how findings from basic research are absorbed into technological development and where societal value is generated in the process.
+- **Science mapping.** Mapping the structure and evolution of science, with a particular interest in interdisciplinarity and knowledge flows across fields.
+- **Scientific innovation.** Understanding how scientific innovation emerges, what shapes it, and how emerging research opportunities can be identified and predicted.
+- **Science–technology linkages.** Investigating how scientific knowledge contributes to technological innovation and how science and technology co-evolve.
+- **AI and the scientific enterprise.** Exploring how artificial intelligence reshapes research practices, scientific collaboration, and knowledge production.
 :::
 :::
 :::
