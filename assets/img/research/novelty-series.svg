@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1005" height="640" viewBox="0 -65 1005 640" role="img" aria-labelledby="title desc">
+  <title id="title">Submission to acceptance by publication year</title>
+  <desc id="desc">High-novelty papers averaged 120.9 days and low-novelty papers averaged 109.1 days. Points show annual means and shaded bands connect the annual 95% confidence intervals.</desc>
+  <!-- Figure 2, doi:10.1002/asi.24725. Coordinates follow the original 1005 x 600 plot. -->
+  <defs>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #171717; }
+      .high { color: #a42d41; }
+      .low { color: #185f94; }
+      .band { fill: currentColor; fill-opacity: 0.18; }
+      .series { fill: none; stroke: currentColor; stroke-width: 4.6; stroke-linejoin: round; }
+      .low .series { stroke-dasharray: 14 8; }
+    </style>
+    <circle id="dot" r="7.7" fill="currentColor" stroke="white" stroke-width="1.5"/>
+    <path id="triangle" d="M0 -10L9 8H-9Z" fill="currentColor" stroke="white" stroke-width="1.5"/>
+  </defs>
+  <rect y="-65" width="1005" height="640" fill="white"/>
+  <g font-size="46" font-weight="bold">
+    <text x="173" y="-14">High novelty</text>
+    <text x="675" y="-14">Low novelty</text>
+  </g>
+  <g font-size="44">
+    <text transform="translate(37 257) rotate(-90)" text-anchor="middle">Days</text>
+    <g text-anchor="end">
+      <text x="130" y="121">120</text>
+      <text x="130" y="273">110</text>
+      <text x="130" y="425">100</text>
+    </g>
+    <g text-anchor="middle">
+      <text x="222" y="562">2002</text>
+      <text x="459" y="562">2006</text>
+      <text x="697" y="562">2010</text>
+      <text x="934" y="562">2014</text>
+    </g>
+  </g>
+  <path fill="none" stroke="#dedede" stroke-width="2" d="M145 105.5H964M145 257.5H964M145 409H964"/>
+  <path fill="none" stroke="#777" stroke-width="2" d="M145 14V510H964M222 510v10M459 510v10M697 510v10M934 510v10"/>
+  <g class="high">
+    <polygon class="band" points="162,51 222,36 281,116 341,100 400,93 459,93 518,88 578,46 637,65 697,34 756,73 816,54 874,73 934,68 934,102 874,105 816,90 756,112 697,78 637,107 578,92 518,137 459,148 400,155 341,175 281,263 222,179 162,295"/>
+    <path class="series" d="M162 177L222 108 281 197 341 136 400 127 459 122 518 113 578 69 637 89 697 59 756 94 816 72 874 89 934 86 M48 -30H150"/>
+    <use href="#dot" x="162" y="177"/><use href="#dot" x="222" y="108"/>
+    <use href="#dot" x="281" y="197"/><use href="#dot" x="341" y="136"/>
+    <use href="#dot" x="400" y="127"/><use href="#dot" x="459" y="122"/>
+    <use href="#dot" x="518" y="113"/><use href="#dot" x="578" y="69"/>
+    <use href="#dot" x="637" y="89"/><use href="#dot" x="697" y="59"/>
+    <use href="#dot" x="756" y="94"/><use href="#dot" x="816" y="72"/>
+    <use href="#dot" x="874" y="89"/><use href="#dot" x="934" y="86"/>
+    <use href="#dot" x="99" y="-30"/>
+  </g>
+  <g class="low">
+    <polygon class="band" points="162,263 222,147 281,345 341,271 400,266 459,259 518,259 578,240 637,269 697,215 756,262 816,237 874,252 934,231 934,267 874,287 816,273 756,297 697,255 637,311 578,287 518,306 459,313 400,329 341,341 281,489 222,291 162,483"/>
+    <path class="series" d="M162 382L222 218 281 418 341 308 400 300 459 289 518 285 578 266 637 293 697 236 756 282 816 257 874 270 934 250 M550 -30H652"/>
+    <use href="#triangle" x="162" y="382"/><use href="#triangle" x="222" y="218"/>
+    <use href="#triangle" x="281" y="418"/><use href="#triangle" x="341" y="308"/>
+    <use href="#triangle" x="400" y="300"/><use href="#triangle" x="459" y="289"/>
+    <use href="#triangle" x="518" y="285"/><use href="#triangle" x="578" y="266"/>
+    <use href="#triangle" x="637" y="293"/><use href="#triangle" x="697" y="236"/>
+    <use href="#triangle" x="756" y="282"/><use href="#triangle" x="816" y="257"/>
+    <use href="#triangle" x="874" y="270"/><use href="#triangle" x="934" y="250"/>
+    <use href="#triangle" x="601" y="-30"/>
+  </g>
+</svg>

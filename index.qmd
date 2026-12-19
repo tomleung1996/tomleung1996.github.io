@@ -55,3 +55,76 @@ His research applies scientometric and computational approaches to understand th
 :::
 :::
 :::
+
+::: {.selected-research}
+::: {.section-heading}
+## Featured Research {.unlisted .unnumbered .unanchored}
+
+[All publications →](publications/index.qmd){.section-link}
+:::
+
+::: {.research-row}
+::: {.research-figure}
+![](assets/img/research/interdisciplinarity.webp){.lightbox group="research" fig-alt="Map of research topics across five fields. Red indicates higher interdisciplinarity and blue indicates lower interdisciplinarity." description="Each dot is a research topic. Redder dots score higher on interdisciplinarity, which combines the mix of disciplines with how much they cite one another. Dashed lines separate biomedical and health sciences (BHS), life and earth sciences (LES), physical sciences and engineering (PSE), mathematics and computer science (MCS), and social sciences and humanities (SSH)."}
+:::
+::: {.research-copy}
+### [What makes a topic interdisciplinary?](https://doi.org/10.1016/j.ipm.2026.105395) {.unlisted .unnumbered .unanchored}
+
+We analyzed 33 million papers to distinguish topics where disciplines simply coexist from those where they actually exchange knowledge. Surprisingly, topics in the social sciences and humanities brought together the widest range of disciplines, yet researchers were the least likely to cite across disciplinary boundaries.
+
+[*Information Processing & Management* · 2027]{.research-source} [Maps ↗](https://doi.org/10.5281/zenodo.18227598){.research-resource}
+:::
+:::
+
+::: {.research-row}
+::: {.research-figure}
+![](assets/img/research/science-map.webp){.lightbox group="research" loading="lazy" fig-alt="Global map of 101,022 research topics, colored by their main field of science." description="Each dot represents one of 101,022 research topics identified in 33 million papers. Nearby dots represent related topics. The color shows which field accounts for the most papers in each topic."}
+:::
+::: {.research-copy}
+### [Building a better map of science](https://doi.org/10.1016/j.ipm.2025.104557) {.unlisted .unnumbered .unanchored}
+
+We improved science mapping by teaching a language model to distinguish important citations from incidental ones.
+
+[*Information Processing & Management* · 2026]{.research-source} [Maps ↗](https://doi.org/10.5281/zenodo.16950694){.research-resource}
+:::
+:::
+
+::: {.research-row}
+::: {.research-figure}
+![](assets/img/research/papers-and-patents.webp){.lightbox group="research" loading="lazy" fig-alt="Five snapshots from 2000 to 2019 show increasing overlap between keyword networks in energy conservation papers and patents." description="Each snapshot shows keywords in energy conservation papers (red), patents (blue), or both (yellow). Larger dots mark more frequent terms. Lines join terms that appear in the same document. By 2019, the two networks were closely intertwined."}
+:::
+::: {.research-copy}
+### [Does science lead technology?](https://doi.org/10.1016/j.joi.2021.101167) {.unlisted .unnumbered .unanchored}
+
+In energy conservation, scientific research sometimes aligns more closely with future patents than with contemporary ones.
+
+[*Journal of Informetrics* · 2021]{.research-source}
+:::
+:::
+
+::: {.research-row}
+::: {.research-figure}
+[![](assets/img/research/wuhan-hierarchy.svg){loading="lazy" fig-alt="Selected Wuhan University units in information management, computer science, and economics and management."}](assets/img/research/opensubaffil-pipeline.webp){.lightbox data-gallery="research" data-description="OpenSubAffil turns author affiliations in OpenAlex into organizational charts. It extracts names, matches variants of the same unit, and infers which unit is the parent of each subunit. The Wuhan University example shows how a research center fits within a school." aria-label="Open the complete OpenSubAffil workflow from the paper"}
+:::
+::: {.research-copy}
+### [OpenSubAffil: Tracing research to the department level](https://doi.org/10.1038/s41597-026-08136-9) {.unlisted .unnumbered .unanchored}
+
+OpenSubAffil disambiguates 638,843 schools, departments, institutes, and centers across 18,635 institutions worldwide and reconstructs their hierarchies. It links them to 40 million affiliation strings in OpenAlex.
+
+[*Scientific Data* · 2026]{.research-source} [Dataset ↗](https://doi.org/10.5281/zenodo.19602782){.research-resource}
+:::
+:::
+
+::: {.research-row}
+::: {.research-figure}
+[![](assets/img/research/novelty-series.svg){loading="lazy" fig-alt="Mean time from submission to acceptance was 120.9 days for high-novelty papers and 109.1 days for low-novelty papers. Shading shows annual 95% confidence intervals."}](assets/img/research/novelty.webp){.lightbox data-gallery="research" data-description="Each point shows the average time from submission to acceptance by publication year. We ranked papers by novelty within each journal and year. Across all years, the top 10% (solid line) averaged 121 days and the bottom 10% (dashed line) averaged 109." aria-label="Open the original JASIST figure with error bars"}
+:::
+::: {.research-copy}
+### [Do novel papers take longer to get accepted?](https://doi.org/10.1002/asi.24725) {.unlisted .unnumbered .unanchored}
+
+We found that greater novelty was associated with longer handling times and a smaller advantage for prestigious authors and institutions.
+
+[*Journal of the Association for Information Science and Technology* · 2023]{.research-source}
+:::
+:::
+:::
