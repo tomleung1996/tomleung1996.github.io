@@ -773,7 +773,10 @@ p {
   }
 
   .profile-contact {
-    width: min(56vw, 210px);
+    width: fit-content;
+    min-width: min(100%, 210px);
+    max-width: 100%;
+    overflow-wrap: anywhere;
     margin-right: auto;
     margin-left: auto;
   }
