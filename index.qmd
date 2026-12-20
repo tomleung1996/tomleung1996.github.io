@@ -84,7 +84,7 @@ We analyzed 33 million papers to distinguish topics where disciplines simply coe
 ::: {.research-copy}
 ### [Building a better map of science](https://doi.org/10.1016/j.ipm.2025.104557) {.unlisted .unnumbered .unanchored}
 
-We improved science mapping by teaching a language model to distinguish important citations from incidental ones.
+Not all citations are equally informative. We used citation importance to help a language model distinguish genuinely related papers from those merely connected by citations.
 
 [*Information Processing & Management* · 2026]{.research-source} [Maps ↗](https://doi.org/10.5281/zenodo.16950694){.research-resource}
 :::
