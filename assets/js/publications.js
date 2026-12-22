@@ -51,37 +51,6 @@
 
     list.replaceChildren(fragment);
     list.dataset.yearGroups = "true";
-
-    const syncVisibleGroups = () => {
-      list.querySelectorAll(".publication-year-group").forEach((group) => {
-        const hasVisiblePost = Array.from(
-          group.querySelectorAll(".quarto-post")
-        ).some((post) => !post.hidden);
-
-        group.hidden = !hasVisiblePost;
-      });
-    };
-
-    const originalFilter = document.querySelector(
-      ".publications-page .quarto-listing-filter input"
-    );
-
-    if (originalFilter) {
-      const filter = originalFilter.cloneNode(true);
-      originalFilter.replaceWith(filter);
-
-      filter.addEventListener("input", () => {
-        const query = filter.value.trim().toLocaleLowerCase();
-
-        posts.forEach((post) => {
-          post.hidden =
-            query.length > 0 &&
-            !post.textContent.toLocaleLowerCase().includes(query);
-        });
-
-        syncVisibleGroups();
-      });
-    }
   };
 
   if (document.readyState === "loading") {

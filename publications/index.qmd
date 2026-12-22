@@ -1,5 +1,5 @@
 ---
-title: Selected English publications
+title: Publications
 body-classes: publications-page
 listing:
   contents: ../publications.yml
@@ -10,7 +10,7 @@ listing:
   page-size: 20
   categories: false
   sort-ui: false
-  filter-ui: true
+  filter-ui: false
 ---
 
 <div class="publications-meta">
