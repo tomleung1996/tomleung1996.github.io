@@ -67,7 +67,20 @@ His research lies at the intersection of **scientometrics, science of science, a
 
 ::: {.research-row}
 ::: {.research-figure}
-![](assets/img/research/interdisciplinarity.webp){.lightbox group="research" fig-alt="Map of research topics across five fields. Red indicates higher interdisciplinarity and blue indicates lower interdisciplinarity." description="Each dot is a research topic. Redder dots score higher on interdisciplinarity, which combines the mix of disciplines with how much they cite one another. Dashed lines separate biomedical and health sciences (BHS), life and earth sciences (LES), physical sciences and engineering (PSE), mathematics and computer science (MCS), and social sciences and humanities (SSH)."}
+![](assets/img/research/science-map.webp){.lightbox group="research" fig-alt="Global map of 101,022 research topics, colored by their main field of science." description="Each dot represents one of 101,022 research topics identified in 33 million papers. Nearby dots represent related topics. The color shows which field accounts for the most papers in each topic."}
+:::
+::: {.research-copy}
+### [Building a better map of science](https://doi.org/10.1016/j.ipm.2025.104557) {.unlisted .unnumbered .unanchored}
+
+No one can read 33 million papers, but a good map lets you see them all at once. We taught AI which papers truly belong together, and this is what modern science looks like.
+
+[*Information Processing & Management* · 2026]{.research-source} [Maps ↗](https://doi.org/10.5281/zenodo.16950694){.research-resource}
+:::
+:::
+
+::: {.research-row}
+::: {.research-figure}
+![](assets/img/research/interdisciplinarity.webp){.lightbox group="research" loading="lazy" fig-alt="Map of research topics across five fields. Red indicates higher interdisciplinarity and blue indicates lower interdisciplinarity." description="Each dot is a research topic. Redder dots score higher on interdisciplinarity, which combines the mix of disciplines with how much they cite one another. Dashed lines separate biomedical and health sciences (BHS), life and earth sciences (LES), physical sciences and engineering (PSE), mathematics and computer science (MCS), and social sciences and humanities (SSH)."}
 :::
 ::: {.research-copy}
 ### [What makes a topic interdisciplinary?](https://doi.org/10.1016/j.ipm.2026.105395) {.unlisted .unnumbered .unanchored}
@@ -75,19 +88,6 @@ His research lies at the intersection of **scientometrics, science of science, a
 We analyzed 33 million papers to distinguish topics where disciplines simply coexist from those where they actually exchange knowledge. Surprisingly, topics in the social sciences and humanities brought together the widest range of disciplines, yet researchers were the least likely to cite across disciplinary boundaries.
 
 [*Information Processing & Management* · 2027]{.research-source} [Maps ↗](https://doi.org/10.5281/zenodo.18227598){.research-resource}
-:::
-:::
-
-::: {.research-row}
-::: {.research-figure}
-![](assets/img/research/science-map.webp){.lightbox group="research" loading="lazy" fig-alt="Global map of 101,022 research topics, colored by their main field of science." description="Each dot represents one of 101,022 research topics identified in 33 million papers. Nearby dots represent related topics. The color shows which field accounts for the most papers in each topic."}
-:::
-::: {.research-copy}
-### [Building a better map of science](https://doi.org/10.1016/j.ipm.2025.104557) {.unlisted .unnumbered .unanchored}
-
-Not all citations are equally informative. We used citation importance to help a language model distinguish genuinely related papers from those merely connected by citations.
-
-[*Information Processing & Management* · 2026]{.research-source} [Maps ↗](https://doi.org/10.5281/zenodo.16950694){.research-resource}
 :::
 :::
 
